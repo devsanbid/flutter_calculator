@@ -1,0 +1,8 @@
+## assigment 4
+create a app name as assigment 4 which has following screen
+ 1. Dashboard screen
+ 2. Employee screen (emplyeeId, fullname, gender, department, username, password ) 
+ display all details ListView sperator
+ 3.grid view screen(display 9 data(image (using Card), name)) width: 3x3 matrix
+
+
